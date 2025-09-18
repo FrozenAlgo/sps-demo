@@ -172,16 +172,16 @@ const News = () => {
 
         {/* More Stories Section */}
         <div>
-          <h2 className="text-3xl font-bold text-gray-900 mb-8 flex items-center">
+          <h2 className="text-3xl font-bold text-gray-900 mb-8 flex items-center ">
             <span className="w-1 h-8 bg-gradient-to-b from-pink-500 to-red-500 rounded-full mr-4"></span>
             More Stories
           </h2>
           
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 ">
             {[...newsArr, ...newsArr.slice(0, 2)].map((news, idx) => (
-              <div
+              <div 
                 key={`more-${idx}`}
-                className="group cursor-pointer relative overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+                className="group cursor-pointer relative overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:scale-105 "
                 onClick={() => setNewsInView(idx % newsArr.length)}
               >
                 <div className="aspect-square overflow-hidden">

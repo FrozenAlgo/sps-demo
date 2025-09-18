@@ -2,6 +2,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/partials/Navbar";
 import Footer from "@/components/partials/Footer";
+import Footer3 from "@/components/partials/Footer3";
+import Footer4 from "@/components/partials/Footer4";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,7 +28,9 @@ export default function RootLayout({ children }) {
       >
         {/* <Navbar /> */}
         {children}
-        <Footer />
+        {/* <Footer /> */}
+        <Footer3 />
+        {/* <Footer4 /> */}
       </body>
     </html>
   );

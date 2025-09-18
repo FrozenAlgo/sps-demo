@@ -120,7 +120,7 @@ const Customer = () => {
     },
   ];
   return (
-    <div className="w-full py-20 bg-gray-50 relative overflow-hidden">
+    <div className="w-full py-20  relative overflow-hidden bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100">
       {/* Left & Right Decorative Graphics */}
       <div className="absolute top-0 left-0 w-64 h-full">
         <div className="w-12 h-12 md:w-48 md:h-48 bg-gradient-to-br from-blue-200/30 to-purple-200/30 rounded-full -translate-x-1/3 -translate-y-1/4 animate-pulse"></div>
